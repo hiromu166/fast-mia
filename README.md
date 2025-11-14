@@ -1,4 +1,10 @@
-# Fast-MIA
+<h1 align="center">Fast-MIA</h1>
+
+<p align="center">
+  <a href="https://nikkei.github.io/fast-mia/">Documentation</a>
+  ·
+  <a href="https://arxiv.org/abs/2510.23074">Paper</a>
+</p>
 
 A framework for efficiently evaluating Membership Inference Attacks (MIA) against Large Language Models (LLMs). This tool enables fast execution of representative membership inference methods using vLLM.
 
